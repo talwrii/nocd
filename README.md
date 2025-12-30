@@ -1,9 +1,10 @@
 # nocd
 Run commands in another directory withinout cd
 
+Warning: this is pure vibe code for now. It will become less so if I add features; or people use it
+
 ## Motivation
 With llms I find myself managing more tasks at the same time while waiting for LLMs to finish and generally doing more stuff. This command lets you run commands in a different directory.
-
 
 ## Alternatives and prior work
 You could run do this with subshells in bash
@@ -32,9 +33,10 @@ nocd --add-dir directory
 
 
 ```
-nocd diretory ls
+nocd sub ls
 ```
 
-Run ls in directory
+Run ls in subdirectory of directory.
+
 
 
